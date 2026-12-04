@@ -9,7 +9,7 @@ environment:
 
 dependencies:
   meta: ^1.16.0
-  react: ^7.3.0
+  react: ^7.3.3
   w_common: '>=3.0.0 <5.0.0'
 
 dev_dependencies:
@@ -19,4 +19,4 @@ dev_dependencies:
   dart_dev: ^4.0.0
   dependency_validator: '>=3.0.0 <6.0.0'
   test: ^1.18.2
-  workiva_analysis_options: ^1.4.1 
+  workiva_analysis_options: ^1.4.1
