@@ -19,8 +19,8 @@ jobs:
       matrix:
         sdk: [ 2.19.6 ]
     steps:
-      - uses: actions/checkout@v2
-      - uses: dart-lang/setup-dart@v0.2
+      - uses: actions/checkout@v7
+      - uses: dart-lang/setup-dart@v1.4
         with:
           sdk: ${{ matrix.sdk }}
 
